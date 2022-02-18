@@ -11,6 +11,6 @@ It will be able to export diagrams to either PNG or SVG formats
 Each of these functions will be provided by both the Web and Desktop UIs using Vu.JS and JavaFX.
 
 ## Sprint 1
-Product Owner: Michael
+**Product Owner**: Michael
 
-Scrum Master: Show
+**Scrum Master**: Show
