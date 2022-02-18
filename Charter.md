@@ -12,4 +12,5 @@ Each of these functions will be provided by both the Web and Desktop UIs using V
 
 ## Sprint 1
 Product Owner: Michael
+
 Scrum Master: Show
