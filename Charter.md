@@ -2,6 +2,12 @@
 
 TODO
 - members and roles per week
+Alex 
+Michael 
+Show
+Ekow
+David
+
 - tools used in project
 - description of project:
 We will Create the following types of UML diagrams: Class, State Chart, Sequence, Use Case.
