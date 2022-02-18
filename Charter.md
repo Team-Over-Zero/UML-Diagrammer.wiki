@@ -9,3 +9,7 @@ We will construct each type of diagram using a vector drawing approach and in ac
 It will be able to associate diagrams to a specific user and be able to save these into "folders" associated with the user. (It will be extensible to later allow collaborative editing.)
 It will be able to export diagrams to either PNG or SVG formats
 Each of these functions will be provided by both the Web and Desktop UIs using Vu.JS and JavaFX.
+
+## Sprint 1
+Product Owner: Michael
+Scrum Master: Show
