@@ -7,4 +7,8 @@ IN PROGRESS <br>
 |                                                            	| App draws that shape and adds it to the diagram 	|
 |                                                            	|                                                 	|
 
-##Use Case 2: Adding an Edge Between Shapes
+##Use Case 2: Adding an Edge Between Shapes<br>
+| User                                                                | System                            |
+|---------------------------------------------------------------------|-----------------------------------|
+| User clicks on edge of shape and drags their mouse to another shape |                                   |
+|                                                                     | App draws edge between the shapes |
