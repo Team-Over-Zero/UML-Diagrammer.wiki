@@ -13,6 +13,8 @@ IN PROGRESS <br>
 | User clicks on edge of shape and drags their mouse to another shape |                                   |
 |                                                                     | App draws edge between the shapes |
 <br>
+
+
 ##Use Case 3: User Saves Data <br>
 | User             | System                                                             |
 |------------------|--------------------------------------------------------------------|
@@ -21,6 +23,7 @@ IN PROGRESS <br>
 |                  | Diagram information is sent to the backend's database to be stored |
 <br>
 ##Use Case 4: User logins into their account<br>
+
 | User                     | System                                                                                                                               |
 |--------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
 | User opens app           |                                                                                                                                      |
