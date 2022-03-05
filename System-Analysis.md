@@ -1,4 +1,4 @@
-IN PROGRESS <br>
+Desktop Application <br>
 Use Case 1: Adding a shape
 
 | User                                                       	| System                                          	|
@@ -30,3 +30,5 @@ Use Case 4: User logins into their account<br>
 |                          | App displays login screen                                                                                                            |
 | User inputs credentials  |                                                                                                                                      |
 |                          | If the credentials are valid, the user is logged in to the account.  Otherwise the login is denied until  the credentials are valid. |
+
+<br>
