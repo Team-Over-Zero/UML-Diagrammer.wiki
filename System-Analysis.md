@@ -1,5 +1,5 @@
 IN PROGRESS <br>
-##Use Case 1: Adding a shape
+Use Case 1: Adding a shape
 
 | User                                                       	| System                                          	|
 |------------------------------------------------------------	|-------------------------------------------------	|
@@ -15,14 +15,14 @@ IN PROGRESS <br>
 <br>
 
 
-##Use Case 3: User Saves Data <br>
+Use Case 3: User Saves Data <br>
 | User             | System                                                             |
 |------------------|--------------------------------------------------------------------|
 | User clicks save |                                                                    |
 |                  | Diagram information is saved                                       |
 |                  | Diagram information is sent to the backend's database to be stored |
 <br>
-##Use Case 4: User logins into their account<br>
+Use Case 4: User logins into their account<br>
 
 | User                     | System                                                                                                                               |
 |--------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
