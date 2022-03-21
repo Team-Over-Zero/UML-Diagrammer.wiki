@@ -20,3 +20,8 @@ Each of these functions will be provided by both the Web and Desktop UIs using V
 **Product Owner**: Michael
 
 **Scrum Master**: Show
+
+## Sprint 2
+**Product Owner**: Show
+
+**Scrum Master**: David
