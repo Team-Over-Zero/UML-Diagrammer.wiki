@@ -9,5 +9,5 @@ Class Diagram as JPEG:
 ![Class diagram (1)](https://user-images.githubusercontent.com/66806176/156935299-ad9fa430-3730-476f-a7ef-dae40a57892f.jpeg)
 
 Class Diagram as SVG:
-![Class diagram (1)](https://user-images.githubusercontent.com/66806176/156935382-d1bad69b-4dfc-4eab-8f2b-e42ef463ac79.svg)
+![Team OverZero Project Diagram](https://user-images.githubusercontent.com/66806176/162659167-841dfbf1-9c62-4325-b7e3-c85f1a391e0a.svg)
 
