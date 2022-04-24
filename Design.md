@@ -1,7 +1,3 @@
-TODO 
-Finalize Design
-
-
 ## UI editor specification
 ### Shapes to draw
 A. line
@@ -66,13 +62,6 @@ E. for state chart
 | 2. The user clicks on line              |
 | 3. The user clicks on the delete button |
 | 4. The system removes the line          |
-
-| Edit a Line                                    |
-|------------------------------------------------|
-| 1. The system is in select mode                |
-| 2. The user clicks on line                     |
-| 3. The user makes a change to the line options |
-| 4. The system updates the line                 |
 
 | Add Shape                                                                  |
 |----------------------------------------------------------------------------|
