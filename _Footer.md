@@ -11,8 +11,10 @@ Use Case Diagram Sprint 3:
 
 Class Diagram as JPEG:
 
-![Team OverZero Project Diagram](https://user-images.githubusercontent.com/66806176/162659242-25030ec1-9db4-4371-9e74-f773c57445f2.jpeg)
+![Team OverZero Project Diagram](https://user-images.githubusercontent.com/74218656/165000682-33143c7b-b812-4bf2-b2e6-b89361714cfd.jpeg)
 
 Class Diagram as SVG:
-![Team OverZero Project Diagram](https://user-images.githubusercontent.com/66806176/162659167-841dfbf1-9c62-4325-b7e3-c85f1a391e0a.svg)
+![Team OverZero Project Diagram](http
+
+s://user-images.githubusercontent.com/66806176/162659167-841dfbf1-9c62-4325-b7e3-c85f1a391e0a.svg)
 
